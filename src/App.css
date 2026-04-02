@@ -1,0 +1,16 @@
+.grid-layout {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 35px;
+  align-items: flex-start;
+}
+
+@media (max-width: 1024px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-group {
+  margin-bottom: 20px;
+}

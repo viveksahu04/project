@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Arjun Patel",
+    "age": 45,
+    "symptoms": ["chest pain", "shortness of breath"],
+    "triage_priority": 1,
+    "icu_required": true,
+    "length_of_stay_days": 8,
+    "department": "Cardiology",
+    "doctor_assigned": "Dr. R. Sharma"
+  },
+  {
+    "id": 2,
+    "name": "Priya Singh",
+    "age": 22,
+    "symptoms": ["fever", "cough"],
+    "triage_priority": 4,
+    "icu_required": false,
+    "length_of_stay_days": 1,
+    "department": "General Medicine",
+    "doctor_assigned": "Dr. A. Gupta"
+  },
+  {
+    "id": 3,
+    "name": "Ramesh Kumar",
+    "age": 68,
+    "symptoms": ["fainting", "high blood pressure"],
+    "triage_priority": 2,
+    "icu_required": true,
+    "length_of_stay_days": 5,
+    "department": "Neurology",
+    "doctor_assigned": "Dr. K. Desai"
+  },
+  {
+    "id": 4,
+    "name": "Sunita Verma",
+    "age": 30,
+    "symptoms": ["fracture", "pain"],
+    "triage_priority": 3,
+    "icu_required": false,
+    "length_of_stay_days": 2,
+    "department": "Orthopedics",
+    "doctor_assigned": "Dr. V. Menon"
+  },
+  {
+    "id": 5,
+    "name": "M. Nambiar",
+    "age": 75,
+    "symptoms": ["confusion", "weakness"],
+    "triage_priority": 2,
+    "icu_required": false,
+    "length_of_stay_days": 7,
+    "department": "Emergency",
+    "doctor_assigned": "Dr. S. Reddy"
+  }
+]
